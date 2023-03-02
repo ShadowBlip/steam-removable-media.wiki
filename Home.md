@@ -53,4 +53,4 @@ This will format the entire sda drive as EXT4, mount it, and initialize it as a 
 
 **Mounting a drive**
 
-EXT4 devices that are supported will automatically mount to /run/media/<user>/<disk UUID>
+EXT4 devices that are supported will automatically mount to /run/media/_user_/_disk UUID_
