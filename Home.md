@@ -9,7 +9,7 @@ This utility allows you to use any additional solid state or hard drive in the s
 - nvmeXnY devices: NVME drives that plug into an M.2 slot on the motherboard or PCI-E slot.
 
 ## Supported file systems
-Currently, only EXT4 filesystem partitions are currently supported.
+Currently, only EXT4 filesystem partitions are supported.
 
 
 # Adding additional Steam libraries
