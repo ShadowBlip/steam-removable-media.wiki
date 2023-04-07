@@ -48,9 +48,10 @@ In this case, there is a 64GB USB Flash drive (sda) and a 4TB USB hard drive (sd
 
 **Formatting an entire drive**
 
-Once a device has been identified, run the following command: ```/usr/bin/shadowblip/format-media --full --device /dev/sda```
+Once a device has been identified, run the following command: `/usr/bin/shadowblip/format-media --full --device /dev/sda`
 This will format the entire sda drive as EXT4, mount it, and initialize it as a steam library.
 
 **Mounting a drive**
 
-EXT4 devices that are supported will automatically mount to /run/media/_user_/_disk-UUID_
+EXT4 devices that are supported will automatically mount to /run/media/_user_/_partition-UUID_
+To attempt a manual mount, run the following command: `sudo /usr/lib/media-support/mount_media/sh add sda1`
