@@ -54,4 +54,5 @@ This will format the entire sda drive as EXT4, mount it, and initialize it as a 
 **Mounting a drive**
 
 EXT4 devices that are supported will automatically mount to /run/media/_user_/_partition-UUID_
+
 To attempt a manual mount, run the following command: `sudo /usr/lib/media-support/mount_media/sh add sda1`
